@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms scopen_reentrancy_blocked
+#print axioms scopen_underpaid_rejected
+#print axioms scopen_zero_owner_rejected
+#print axioms scopen_mint_preserves_cap
+#print axioms scopen_mint_conserves_supply_diff
+end LeanVerify
